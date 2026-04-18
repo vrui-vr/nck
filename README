@@ -1,6 +1,6 @@
 ========================================================================
-README for Nanotech Construction Kit 2.9
-Copyright (c) 2004-2025 Oliver Kreylos
+README for Nanotech Construction Kit 2.10
+Copyright (c) 2004-2026 Oliver Kreylos
 ========================================================================
 
 Overview
@@ -20,8 +20,8 @@ http://idav.ucdavis.edu/~okreylos/ResDev/NanoTech
 Requirements
 ============
 
-The Nanotech Construction Kit requires Vrui version 13.1 build 001 or
-newer, and the Vrui Collaboration Infrastructure version 10.3 or newer.
+The Nanotech Construction Kit requires Vrui version 15.0 build 001 or
+newer, and the Vrui Collaboration Infrastructure version 10.5 or newer.
 
 Installation Guide
 ==================
@@ -52,7 +52,7 @@ be used from multiple user accounts.
 2. Change into the Nanotech Construction Kit base directory:
    > cd NCK-<version>
 
-3. If the Vrui version installed in step 0 was not 13.1, or Vrui's
+3. If the Vrui version installed in step 0 was not 15.0, or Vrui's
    installation directory was changed from the default of /usr/local,
    adapt the makefile using a text editor. Change the value of
    VRUI_MAKEDIR close to the beginning of the file as follows:

@@ -1,7 +1,7 @@
 ########################################################################
 # Makefile for Nanotech Construction Kit, an interactive molecular
 # dynamics simulation.
-# Copyright (c) 2008-2025 Oliver Kreylos
+# Copyright (c) 2008-2026 Oliver Kreylos
 #
 # This file is part of the Nanotech Construction Kit.
 # 
@@ -25,7 +25,7 @@
 # matches the default Vrui installation; if Vrui's installation
 # directory was changed during Vrui's installation, the directory below
 # must be adapted.
-VRUI_MAKEDIR = /usr/local/share/Vrui-13.1/make
+VRUI_MAKEDIR ?= /usr/local/share/Vrui-15.0/make
 
 # Base installation directory for the Nanotech Construction Kit. If this
 # is set to the default of $(PROJECT_ROOT), the Nanotech Construction
@@ -49,7 +49,7 @@ PROJECT_DISPLAYNAME = Nanotech Construction Kit
 # major.minor version number found in VERSION in the root package
 # directory.
 PROJECT_MAJOR = 2
-PROJECT_MINOR = 9
+PROJECT_MINOR = 10
 
 # Include definitions for the system environment and system-provided
 # packages

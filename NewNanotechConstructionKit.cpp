@@ -1,7 +1,7 @@
 /***********************************************************************
 New version of Nanotech Construction Kit for multithreading and remote
 collaboration.
-Copyright (c) 2017-2025 Oliver Kreylos
+Copyright (c) 2017-2026 Oliver Kreylos
 
 The Nanotech Construction Kit is free software; you can redistribute it
 and/or modify it under the terms of the GNU General Public License as
@@ -32,6 +32,7 @@ Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307 USA
 #include <Misc/CompoundMarshallers.h>
 #include <Misc/ConfigurationFile.h>
 #include <Realtime/Time.h>
+#include <Threads/FunctionCalls.h>
 #include <IO/File.h>
 #include <IO/OpenFile.h>
 #include <Cluster/MulticastPipe.h>
@@ -639,8 +640,8 @@ void NewNanotechConstructionKit::createMainMenu(void)
 	GLMotif::Button* saveButton=new GLMotif::Button("SaveButton",mainMenu,"Save Unit File...");
 	
 	/* Hook the file selection helper into the pair of buttons: */
-	unitFileHelper.addLoadCallback(loadButton,Misc::createFunctionCall(this,&NewNanotechConstructionKit::loadUnitFileCallback));
-	unitFileHelper.addSaveCallback(saveButton,Misc::createFunctionCall(this,&NewNanotechConstructionKit::saveUnitFileCallback));
+	unitFileHelper.addLoadCallback(loadButton,*Threads::createFunctionCall(this,&NewNanotechConstructionKit::loadUnitFileCallback));
+	unitFileHelper.addSaveCallback(saveButton,*Threads::createFunctionCall(this,&NewNanotechConstructionKit::saveUnitFileCallback));
 	
 	new GLMotif::Separator("Sep1",mainMenu,GLMotif::Separator::HORIZONTAL,0.0f,GLMotif::Separator::LOWERED);
 	
